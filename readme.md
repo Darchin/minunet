@@ -2,7 +2,7 @@
 
 MinuNet is a 3D medical image segmentation network built on nnU-Net v2. It uses depthwise-separable inverted bottleneck blocks and a strided stem to reduce the cost of processing volumetric images. Its planner chooses target spacing and stem strides together to account for image anisotropy.
 
-This repository contains the implementation used for *MinuNet: Efficiency-driven design for volumetric medical image segmentation*, by Mehdi Rejali, Maryam Jabbari, Mohammad Moein Firouzi, Mohammad Reza Ketabi Delshad, and Fatemeh Shakeri. Author order is provisional.
+This repository contains the implementation used for *MinuNet: Efficiency-driven design for volumetric medical image segmentation*, by Mehdi Rejali, Maryam Jabbari, Mohammad Moein Firouzi, Mohammad Reza Ketabi Delshad, and Fatemeh Shakeri.
 
 ## What is included
 
